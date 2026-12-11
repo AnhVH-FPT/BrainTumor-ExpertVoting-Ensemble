@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "An expert voting system for brain tumor classification using MRI images"
+authors:
+  - family-names: Vu
+    given-names: Ha Anh
+    orcid: "https://orcid.org/0009-0002-4921-9823"
+  - family-names: Santosh
+    given-names: K.C.
+  - family-names: Vajda
+    given-names: Szilárd
+    orcid: "https://orcid.org/0000-0002-0717-9619"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "An expert voting system for brain tumor classification using MRI images"
+  authors:
+    - family-names: Vu
+      given-names: Ha Anh
+      orcid: "https://orcid.org/0009-0002-4921-9823"
+    - family-names: Santosh
+      given-names: K.C.
+    - family-names: Vajda
+      given-names: Szilárd
+      orcid: "https://orcid.org/0000-0002-0717-9619"
+  journal: "Procedia Computer Science"
+  volume: 260
+  start: 316
+  end: 324
+  year: 2025
+  publisher:
+    name: "Elsevier B.V."
+  conference:
+    name: "Seventh International Conference on Recent Trends in Image Processing and Pattern Recognition (RTIP2R-2024)"
+  doi: "10.1016/j.procs.2025.03.207"
+  url: "https://www.sciencedirect.com/science/article/pii/S1877050925009512"

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "expertvote"
+version = "1.0.0"
+description = "Expert voting system for brain tumor classification using MRI images (RTIP2R 2024, Procedia Computer Science)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Ha Anh Vu" },
+    { name = "K.C. Santosh" },
+    { name = "Szilárd Vajda" },
+]
+dependencies = [
+    "tensorflow>=2.12",
+    "numpy",
+    "opencv-python",
+    "scikit-learn",
+    "scikit-image",
+    "scipy",
+    "h5py",
+    "joblib",
+    "matplotlib",
+    "seaborn",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.urls]
+Paper = "https://doi.org/10.1016/j.procs.2025.03.207"
+
+[tool.setuptools]
+packages = ["expertvote"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

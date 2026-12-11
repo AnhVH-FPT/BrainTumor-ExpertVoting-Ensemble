@@ -1,0 +1,22 @@
+# data and experiment outputs (not versioned)
+data/*
+!data/README.md
+outputs/
+figures/
+*.keras
+*.h5
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
